@@ -1,7 +1,7 @@
 [tools]
-uv = "0.13.14"
+uv = "0.14.0"
 # Lint tools run by .github/workflows/lint.yml (Renovate keeps them current).
-dprint = "0.66.3"
+dprint = "0.67.1"
 yamlfmt = "0.21.0"
 actionlint = "1.7.12"
 gitleaks = "8.30.1"
@@ -10,4 +10,4 @@ shfmt = "3.15.0"
 trivy = "0.77.0"
 zizmor = "1.33.1"
 "pipx:yamllint" = "1.38.0"
-"pipx:checkov" = "3.4.14"
+"pipx:checkov" = "3.4.15"
